@@ -182,7 +182,7 @@ export default async function Home(): Promise<React.JSX.Element> {
             <div className="relative overflow-hidden rounded-3xl border border-primary/20 bg-primary shadow-xl">
               <div className="relative aspect-[5/4] w-full">
                 <Image
-                  src="/images/hamper-hero-showcase.svg"
+                  src="/images/hamper-hero-showcase.webp"
                   alt="Koleksi box hampers emerald dan aksen foil emas RayaGift Studio"
                   fill
                   priority
@@ -377,7 +377,7 @@ export default async function Home(): Promise<React.JSX.Element> {
           <div className="grid grid-cols-2 gap-3 lg:col-span-5">
             <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-primary-foreground/20">
               <Image
-                src="/images/branding-emboss.svg"
+                src="/images/branding-emboss.webp"
                 alt="Contoh emboss logo foil emas pada tutup hardbox"
                 fill
                 sizes="(max-width: 1024px) 45vw, 22vw"
@@ -386,7 +386,7 @@ export default async function Home(): Promise<React.JSX.Element> {
             </div>
             <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-primary-foreground/20">
               <Image
-                src="/images/branding-tumbler.svg"
+                src="/images/branding-tumbler.webp"
                 alt="Contoh grafir laser logo pada tumbler stainless dan mug"
                 fill
                 sizes="(max-width: 1024px) 45vw, 22vw"

@@ -33,11 +33,11 @@
       "boxMaterial": "Rigid Board 1200gsm lapis Linen Ivory + pita satin hijau zamrud",
       "leadTimeDays": "5–7 hari kerja",
       "moq": 15,
-      "image": "/images/hamper-silver.svg",
+      "image": "/images/hamper-silver.webp",
       "gallery": [
-        "/images/hamper-silver.svg",
-        "/images/branding-card.svg",
-        "/images/branding-sleeve.svg"
+        "/images/hamper-silver.webp",
+        "/images/branding-card.webp",
+        "/images/branding-sleeve.webp"
       ],
       "items": [
         { "name": "Nastar Butter Wisjman", "detail": "Toples kaca kedap udara, 250g", "qty": "1 jar" },
@@ -75,11 +75,11 @@
       "boxMaterial": "Corrugated E-Flute Kraft Laminasi Doff + insert foam rapi",
       "leadTimeDays": "5–8 hari kerja",
       "moq": 10,
-      "image": "/images/hamper-onboarding.svg",
+      "image": "/images/hamper-onboarding.webp",
       "gallery": [
-        "/images/hamper-onboarding.svg",
-        "/images/branding-tumbler.svg",
-        "/images/branding-card.svg"
+        "/images/hamper-onboarding.webp",
+        "/images/branding-tumbler.webp",
+        "/images/branding-card.webp"
       ],
       "items": [
         { "name": "Tumbler Stainless Vacuum 500ml", "detail": "Matte emerald atau warm ivory", "qty": "1 pcs" },
@@ -119,12 +119,12 @@
       "boxMaterial": "Magnetic Hardbox 1500gsm Emerald Foil Gold + sleeve custom",
       "leadTimeDays": "6–9 hari kerja",
       "moq": 20,
-      "image": "/images/hamper-gold.svg",
+      "image": "/images/hamper-gold.webp",
       "gallery": [
-        "/images/hamper-gold.svg",
-        "/images/branding-emboss.svg",
-        "/images/branding-sleeve.svg",
-        "/images/branding-tumbler.svg"
+        "/images/hamper-gold.webp",
+        "/images/branding-emboss.webp",
+        "/images/branding-sleeve.webp",
+        "/images/branding-tumbler.webp"
       ],
       "items": [
         { "name": "Nastar Butter Wisjman Premium", "detail": "Toples kaca tutup kuningan, 300g", "qty": "1 jar" },
@@ -165,11 +165,11 @@
       "boxMaterial": "Magnetic Hardbox 1500gsm Pine-Amber + pita satin emas",
       "leadTimeDays": "6–9 hari kerja",
       "moq": 20,
-      "image": "/images/hamper-natal.svg",
+      "image": "/images/hamper-natal.webp",
       "gallery": [
-        "/images/hamper-natal.svg",
-        "/images/branding-emboss.svg",
-        "/images/branding-card.svg"
+        "/images/hamper-natal.webp",
+        "/images/branding-emboss.webp",
+        "/images/branding-card.webp"
       ],
       "items": [
         { "name": "Dark Chocolate Almond Bark", "detail": "Kaleng gift edition, 200g", "qty": "1 tin" },
@@ -210,12 +210,12 @@
       "boxMaterial": "Double-Layer Hardbox Velvet Emerald + Clasp Kuningan",
       "leadTimeDays": "7–12 hari kerja",
       "moq": 10,
-      "image": "/images/hamper-platinum.svg",
+      "image": "/images/hamper-platinum.webp",
       "gallery": [
-        "/images/hamper-platinum.svg",
-        "/images/branding-emboss.svg",
-        "/images/branding-tumbler.svg",
-        "/images/branding-sleeve.svg"
+        "/images/hamper-platinum.webp",
+        "/images/branding-emboss.webp",
+        "/images/branding-tumbler.webp",
+        "/images/branding-sleeve.webp"
       ],
       "items": [
         { "name": "Kurma Ajwa Al-Madinah Grade A", "detail": "Kotak eksklusif segel higienis, 350g", "qty": "1 box" },
@@ -255,11 +255,11 @@
       "boxMaterial": "Double-Layer Hardbox Forest Slate + Hot Stamp Emas",
       "leadTimeDays": "8–12 hari kerja",
       "moq": 10,
-      "image": "/images/hamper-natal.svg",
+      "image": "/images/hamper-natal.webp",
       "gallery": [
-        "/images/hamper-natal.svg",
-        "/images/branding-emboss.svg",
-        "/images/branding-tumbler.svg"
+        "/images/hamper-natal.webp",
+        "/images/branding-emboss.webp",
+        "/images/branding-tumbler.webp"
       ],
       "items": [
         { "name": "French Press Stainless Insulated", "detail": "Kapasitas 600ml, double wall", "qty": "1 pcs" },
@@ -299,12 +299,12 @@
       "boxMaterial": "Peti Kayu Sungkai Finishing Walnut / Custom Velvet Chest",
       "leadTimeDays": "10–14 hari kerja",
       "moq": 10,
-      "image": "/images/hamper-vip.svg",
+      "image": "/images/hamper-vip.webp",
       "gallery": [
-        "/images/hamper-vip.svg",
-        "/images/branding-emboss.svg",
-        "/images/branding-tumbler.svg",
-        "/images/branding-card.svg"
+        "/images/hamper-vip.webp",
+        "/images/branding-emboss.webp",
+        "/images/branding-tumbler.webp",
+        "/images/branding-card.webp"
       ],
       "items": [
         { "name": "Kurma Medjool Jumbo Reserve", "detail": "Kotak kayu mini ukir, 450g", "qty": "1 box" },
@@ -343,11 +343,11 @@
       "boxMaterial": "Custom Hardbox Suede Interior + Penutup Magnetik",
       "leadTimeDays": "9–14 hari kerja",
       "moq": 10,
-      "image": "/images/hamper-onboarding.svg",
+      "image": "/images/hamper-onboarding.webp",
       "gallery": [
-        "/images/hamper-onboarding.svg",
-        "/images/branding-tumbler.svg",
-        "/images/branding-emboss.svg"
+        "/images/hamper-onboarding.webp",
+        "/images/branding-tumbler.webp",
+        "/images/branding-emboss.webp"
       ],
       "items": [
         { "name": "Leather Desk Valet & Card Holder", "detail": "Material microfiber leather warna emerald/espresso", "qty": "1 set" },
@@ -381,7 +381,7 @@
       "leadTimeExtraDays": 1,
       "description": "Cetak logo perusahaan, tanda tangan direksi, serta pesan khusus berbahasa Indonesia atau Inggris. Gratis untuk pemesanan minimal 20 box.",
       "acceptedFormats": "PDF vektor, AI, EPS, atau PNG transparan min. 300 DPI",
-      "previewImage": "/images/branding-card.svg"
+      "previewImage": "/images/branding-card.webp"
     },
     {
       "id": "sleeve-pita",
@@ -394,7 +394,7 @@
       "leadTimeExtraDays": 2,
       "description": "Sleeve kertas bertekstur membungkus box dengan warna brand perusahaan, dipadukan pita satin sablon foil emas atau perak.",
       "acceptedFormats": "AI / EPS / PDF CMYK dengan bleed 3mm",
-      "previewImage": "/images/branding-sleeve.svg"
+      "previewImage": "/images/branding-sleeve.webp"
     },
     {
       "id": "emboss-box",
@@ -407,7 +407,7 @@
       "leadTimeExtraDays": 3,
       "description": "Teknik cetak timbul dengan foil emas, rose gold, atau perak untuk tampilan permanen dan eksklusif tepat di bagian tengah tutup box.",
       "acceptedFormats": "File vektor 1 warna (AI / EPS / SVG / PDF outline)",
-      "previewImage": "/images/branding-emboss.svg"
+      "previewImage": "/images/branding-emboss.webp"
     },
     {
       "id": "grafir-tumbler",
@@ -420,7 +420,7 @@
       "leadTimeExtraDays": 3,
       "description": "Grafir laser presisi tinggi yang tidak mudah pudar saat dicuci. Tersedia opsi penambahan nama individual penerima untuk kebutuhan VVIP.",
       "acceptedFormats": "Vektor hitam-putih solid (AI / SVG / EPS)",
-      "previewImage": "/images/branding-tumbler.svg"
+      "previewImage": "/images/branding-tumbler.webp"
     },
     {
       "id": "hardbox-custom-warna",
@@ -433,7 +433,7 @@
       "leadTimeExtraDays": 5,
       "description": "Pembuatan warna kertas linen hardbox dan tali pita mengikuti kode Pantone / brand guideline perusahaan Anda secara menyeluruh.",
       "acceptedFormats": "Brand guideline PDF + kode Pantone/HEX",
-      "previewImage": "/images/branding-emboss.svg"
+      "previewImage": "/images/branding-emboss.webp"
     }
   ],
   "clients": [
