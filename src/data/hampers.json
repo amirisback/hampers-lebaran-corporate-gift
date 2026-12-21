@@ -1,0 +1,582 @@
+{
+  "studio": {
+    "brandName": "RayaGift Studio",
+    "tagline": "Hampers Lebaran & Corporate Gift untuk Klien, Mitra, dan Tim Perusahaan",
+    "whatsappNumber": "6281290008812",
+    "whatsappDisplay": "+62 812-9000-8812",
+    "email": "corporate@rayagiftstudio.id",
+    "address": "Jl. Kemang Timur No. 48, Bangka, Mampang Prapatan",
+    "city": "Jakarta Selatan 12730",
+    "operatingHours": "Senin – Sabtu, 08.30 – 17.30 WIB",
+    "quotationSla": "Surat penawaran resmi dikirim maksimal 2 jam kerja",
+    "activeSeasonLabel": "Pre-Order Lebaran 2027 Batch 2 Dibuka",
+    "poDeadlineGlobal": "10 Maret 2027",
+    "taxRatePercent": 11,
+    "multiAddressHandlingPerPoint": 18000
+  },
+  "packages": [
+    {
+      "id": "pkg-silver-fitri",
+      "slug": "silver-fitri-harmoni",
+      "sku": "RG-SLV-01",
+      "name": "Silver Fitri Harmoni",
+      "tier": "silver",
+      "occasion": "lebaran",
+      "pricePerBox": 285000,
+      "compareAtPrice": 325000,
+      "badge": "Favorit Tim HR",
+      "featured": true,
+      "shortDescription": "Paket ringkas elegan untuk apresiasi karyawan dan mitra operasional dalam jumlah besar.",
+      "description": "Dirancang khusus untuk kebutuhan distribusi skala luas dengan tampilan tetap berkelas. Dikemas dalam rigid box ivory berlapis linen tekstur, lengkap dengan cookies artisan, teh celup rempah nusantara, dan kartu ucapan custom logo perusahaan.",
+      "dimensions": "24 × 18 × 11 cm",
+      "weightGram": 1150,
+      "boxMaterial": "Rigid Board 1200gsm lapis Linen Ivory + pita satin hijau zamrud",
+      "leadTimeDays": "5–7 hari kerja",
+      "moq": 15,
+      "image": "/images/hamper-silver.svg",
+      "gallery": [
+        "/images/hamper-silver.svg",
+        "/images/branding-card.svg",
+        "/images/branding-sleeve.svg"
+      ],
+      "items": [
+        { "name": "Nastar Butter Wisjman", "detail": "Toples kaca kedap udara, 250g", "qty": "1 jar" },
+        { "name": "Kastengel Keju Edam", "detail": "Toples kaca kedap udara, 220g", "qty": "1 jar" },
+        { "name": "Artisan Black Tea & Cardamom", "detail": "Kaleng tin foil gold, 12 teabag", "qty": "1 tin" },
+        { "name": "Kartu Ucapan Custom Logo", "detail": "Art carton 310gsm doff + amplop linen", "qty": "1 pcs" }
+      ],
+      "volumeDiscounts": [
+        { "minQty": 50, "maxQty": 99, "discountPercent": 5 },
+        { "minQty": 100, "maxQty": 249, "discountPercent": 8 },
+        { "minQty": 250, "maxQty": null, "discountPercent": 12 }
+      ],
+      "quota": {
+        "batchLabel": "Batch 2 Lebaran",
+        "booked": 196,
+        "total": 250,
+        "closingDate": "2027-03-10",
+        "estimatedDispatchWindow": "15–22 Maret 2027"
+      },
+      "allowedBrandingIds": ["kartu-ucapan", "sleeve-pita", "emboss-box"]
+    },
+    {
+      "id": "pkg-silver-onboarding",
+      "slug": "silver-sambut-tim",
+      "sku": "RG-SLV-02",
+      "name": "Silver Sambut Tim",
+      "tier": "silver",
+      "occasion": "onboarding-event",
+      "pricePerBox": 265000,
+      "featured": false,
+      "shortDescription": "Welcome kit fungsional untuk karyawan baru, peserta seminar, atau gathering kantor.",
+      "description": "Kombinasi merchandise meja kerja bernuansa minimalis emerald-ivory yang siap diberi logo perusahaan. Cocok untuk kebutuhan onboarding bulanan, townhall, maupun suvenir konferensi.",
+      "dimensions": "28 × 22 × 9 cm",
+      "weightGram": 920,
+      "boxMaterial": "Corrugated E-Flute Kraft Laminasi Doff + insert foam rapi",
+      "leadTimeDays": "5–8 hari kerja",
+      "moq": 10,
+      "image": "/images/hamper-onboarding.svg",
+      "gallery": [
+        "/images/hamper-onboarding.svg",
+        "/images/branding-tumbler.svg",
+        "/images/branding-card.svg"
+      ],
+      "items": [
+        { "name": "Tumbler Stainless Vacuum 500ml", "detail": "Matte emerald atau warm ivory", "qty": "1 pcs" },
+        { "name": "Hardcover Notebook A5", "detail": "160 halaman ivory 100gsm, tali penanda", "qty": "1 pcs" },
+        { "name": "Gel Pen Metalik Hitam", "detail": "Tinta 0.5mm smooth writing", "qty": "1 pcs" },
+        { "name": "Kartu Sambutan Custom Logo", "detail": "Art carton 310gsm cetak full color", "qty": "1 pcs" }
+      ],
+      "volumeDiscounts": [
+        { "minQty": 30, "maxQty": 74, "discountPercent": 5 },
+        { "minQty": 75, "maxQty": 199, "discountPercent": 9 },
+        { "minQty": 200, "maxQty": null, "discountPercent": 13 }
+      ],
+      "quota": {
+        "batchLabel": "Ready Produksi Q1",
+        "booked": 84,
+        "total": 150,
+        "closingDate": "2027-03-31",
+        "estimatedDispatchWindow": "7 hari setelah PO disetujui"
+      },
+      "allowedBrandingIds": ["kartu-ucapan", "sleeve-pita", "grafir-tumbler"]
+    },
+    {
+      "id": "pkg-gold-raya",
+      "slug": "gold-raya-nusantara",
+      "sku": "RG-GLD-01",
+      "name": "Gold Raya Nusantara",
+      "tier": "gold",
+      "occasion": "lebaran",
+      "pricePerBox": 495000,
+      "compareAtPrice": 560000,
+      "badge": "Best Seller Korporat",
+      "featured": true,
+      "shortDescription": "Pilihan utama perbankan, fintech, dan BUMN untuk klien bisnis dan jajaran manajer.",
+      "description": "Menyatukan kemasan hardbox emerald foil emas dengan kurasi sajian klasik dan perlengkapan minum stainless steel. Memberikan kesan hangat, prestisius, dan mudah dikustomisasi dengan identitas visual perusahaan.",
+      "dimensions": "31 × 23 × 12 cm",
+      "weightGram": 1850,
+      "boxMaterial": "Magnetic Hardbox 1500gsm Emerald Foil Gold + sleeve custom",
+      "leadTimeDays": "6–9 hari kerja",
+      "moq": 20,
+      "image": "/images/hamper-gold.svg",
+      "gallery": [
+        "/images/hamper-gold.svg",
+        "/images/branding-emboss.svg",
+        "/images/branding-sleeve.svg",
+        "/images/branding-tumbler.svg"
+      ],
+      "items": [
+        { "name": "Nastar Butter Wisjman Premium", "detail": "Toples kaca tutup kuningan, 300g", "qty": "1 jar" },
+        { "name": "Kastengel Edam & Rosemary", "detail": "Toples kaca tutup kuningan, 260g", "qty": "1 jar" },
+        { "name": "Madu Hutan Sumbawa Raw", "detail": "Botol kaca heksagonal, 200ml", "qty": "1 btl" },
+        { "name": "Tumbler Stainless 500ml", "detail": "Insulasi panas/dingin hingga 10 jam", "qty": "1 pcs" },
+        { "name": "Artisan Spiced Tea Blend", "detail": "Kaleng emas matte, 15 teabag", "qty": "1 tin" },
+        { "name": "Kartu Ucapan & Amplop Wax Seal", "detail": "Cetak logo & pesan direksi", "qty": "1 set" }
+      ],
+      "volumeDiscounts": [
+        { "minQty": 50, "maxQty": 99, "discountPercent": 6 },
+        { "minQty": 100, "maxQty": 249, "discountPercent": 10 },
+        { "minQty": 250, "maxQty": null, "discountPercent": 14 }
+      ],
+      "quota": {
+        "batchLabel": "Batch 2 Lebaran",
+        "booked": 318,
+        "total": 400,
+        "closingDate": "2027-03-10",
+        "estimatedDispatchWindow": "14–21 Maret 2027"
+      },
+      "allowedBrandingIds": ["kartu-ucapan", "sleeve-pita", "emboss-box", "grafir-tumbler", "hardbox-custom-warna"]
+    },
+    {
+      "id": "pkg-gold-natal",
+      "slug": "gold-sejahtera-natal",
+      "sku": "RG-GLD-02",
+      "name": "Gold Sejahtera Akhir Tahun",
+      "tier": "gold",
+      "occasion": "natal-tahun-baru",
+      "pricePerBox": 520000,
+      "badge": "Favorit Tahun Baru",
+      "featured": false,
+      "shortDescription": "Hampers Natal dan Tahun Baru bernuansa hangat untuk mitra klien lintas kota.",
+      "description": "Kurasi kudapan manis-gurih, cokelat artisan, dan mug keramik berlapis glasir hijau tua. Cocok untuk program apresiasi akhir tahun perusahaan dan ucapan selamat menyambut tahun buku baru.",
+      "dimensions": "31 × 23 × 12 cm",
+      "weightGram": 1920,
+      "boxMaterial": "Magnetic Hardbox 1500gsm Pine-Amber + pita satin emas",
+      "leadTimeDays": "6–9 hari kerja",
+      "moq": 20,
+      "image": "/images/hamper-natal.svg",
+      "gallery": [
+        "/images/hamper-natal.svg",
+        "/images/branding-emboss.svg",
+        "/images/branding-card.svg"
+      ],
+      "items": [
+        { "name": "Dark Chocolate Almond Bark", "detail": "Kaleng gift edition, 200g", "qty": "1 tin" },
+        { "name": "Cinnamon Butter Shortbread", "detail": "Toples kaca kedap udara, 250g", "qty": "1 jar" },
+        { "name": "Single Origin Coffee Gayo Drip", "detail": "Box isi 8 sachet pour-over", "qty": "1 box" },
+        { "name": "Mug Keramik Stoneware 320ml", "detail": "Finishing matte dengan aksen rim emas", "qty": "1 pcs" },
+        { "name": "Lilin Aromaterapi Soy Wax", "detail": "Aroma cedar & citrus, 120g", "qty": "1 jar" }
+      ],
+      "volumeDiscounts": [
+        { "minQty": 50, "maxQty": 99, "discountPercent": 6 },
+        { "minQty": 100, "maxQty": 249, "discountPercent": 10 },
+        { "minQty": 250, "maxQty": null, "discountPercent": 14 }
+      ],
+      "quota": {
+        "batchLabel": "Pre-Order Akhir Tahun",
+        "booked": 112,
+        "total": 200,
+        "closingDate": "2027-11-30",
+        "estimatedDispatchWindow": "10–20 Desember 2027"
+      },
+      "allowedBrandingIds": ["kartu-ucapan", "sleeve-pita", "emboss-box", "grafir-tumbler", "hardbox-custom-warna"]
+    },
+    {
+      "id": "pkg-platinum-kemenangan",
+      "slug": "platinum-kemenangan-eksekutif",
+      "sku": "RG-PLT-01",
+      "name": "Platinum Kemenangan Eksekutif",
+      "tier": "platinum",
+      "occasion": "lebaran",
+      "pricePerBox": 875000,
+      "compareAtPrice": 980000,
+      "badge": "Tier Eksekutif",
+      "featured": true,
+      "shortDescription": "Set hampers premium untuk direksi, nasabah prioritas, dan pemangku kepentingan utama.",
+      "description": "Menampilkan hardbox dua tingkat dengan handle logam kuningan, sepasang cangkir porselen berlis emas, kurma Ajwa pilihan, dan madu hutan premium. Setiap pengiriman dilengkapi QC foto per box dan kartu ucapan cetak timbul.",
+      "dimensions": "36 × 27 × 14 cm",
+      "weightGram": 2850,
+      "boxMaterial": "Double-Layer Hardbox Velvet Emerald + Clasp Kuningan",
+      "leadTimeDays": "7–12 hari kerja",
+      "moq": 10,
+      "image": "/images/hamper-platinum.svg",
+      "gallery": [
+        "/images/hamper-platinum.svg",
+        "/images/branding-emboss.svg",
+        "/images/branding-tumbler.svg",
+        "/images/branding-sleeve.svg"
+      ],
+      "items": [
+        { "name": "Kurma Ajwa Al-Madinah Grade A", "detail": "Kotak eksklusif segel higienis, 350g", "qty": "1 box" },
+        { "name": "Nastar & Kastengel Signature Duo", "detail": "2 toples kaca kristal, @280g", "qty": "2 jar" },
+        { "name": "Madu Manuka-Style Raw Blend", "detail": "Botol kaca tebal 250ml + sendok kayu", "qty": "1 set" },
+        { "name": "Set Cangkir & Saucer Porselen", "detail": "2 cangkir dengan lis gold leaf", "qty": "1 set" },
+        { "name": "Reed Diffuser Oud & Bergamot", "detail": "Botol apothecary 100ml + fiber sticks", "qty": "1 set" },
+        { "name": "Sajadah Travel Tenun Jacquard", "detail": "Termasuk pouch linen emerald", "qty": "1 pcs" }
+      ],
+      "volumeDiscounts": [
+        { "minQty": 25, "maxQty": 49, "discountPercent": 5 },
+        { "minQty": 50, "maxQty": 99, "discountPercent": 9 },
+        { "minQty": 100, "maxQty": null, "discountPercent": 13 }
+      ],
+      "quota": {
+        "batchLabel": "Batch 2 Lebaran",
+        "booked": 142,
+        "total": 180,
+        "closingDate": "2027-03-08",
+        "estimatedDispatchWindow": "12–19 Maret 2027"
+      },
+      "allowedBrandingIds": ["kartu-ucapan", "sleeve-pita", "emboss-box", "grafir-tumbler", "hardbox-custom-warna"]
+    },
+    {
+      "id": "pkg-platinum-cahaya",
+      "slug": "platinum-cahaya-akhir-tahun",
+      "sku": "RG-PLT-02",
+      "name": "Platinum Cahaya Akhir Tahun",
+      "tier": "platinum",
+      "occasion": "natal-tahun-baru",
+      "pricePerBox": 925000,
+      "featured": false,
+      "shortDescription": "Set perayaan akhir tahun kelas eksekutif dengan perangkat seduh kopi dan kudapan artisan.",
+      "description": "Dirancang untuk mempererat relasi bersama klien strategis di penghujung tahun. Memadukan peralatan seduh kopi stainless berlapis matte, cokelat single-origin, dan diffuser ruangan beraroma kayu hangat.",
+      "dimensions": "36 × 27 × 14 cm",
+      "weightGram": 2950,
+      "boxMaterial": "Double-Layer Hardbox Forest Slate + Hot Stamp Emas",
+      "leadTimeDays": "8–12 hari kerja",
+      "moq": 10,
+      "image": "/images/hamper-natal.svg",
+      "gallery": [
+        "/images/hamper-natal.svg",
+        "/images/branding-emboss.svg",
+        "/images/branding-tumbler.svg"
+      ],
+      "items": [
+        { "name": "French Press Stainless Insulated", "detail": "Kapasitas 600ml, double wall", "qty": "1 pcs" },
+        { "name": "Kopi Arabika Bali Kintamani", "detail": "Kaleng vacuum 250g (biji/bubuk)", "qty": "1 tin" },
+        { "name": "Single-Origin Praline Assortment", "detail": "Box 12 butir artisanal", "qty": "1 box" },
+        { "name": "Butter Cookies Macadamia", "detail": "Toples kaca besar, 300g", "qty": "1 jar" },
+        { "name": "Reed Diffuser Sandalwood & Amber", "detail": "Botol kaca 120ml", "qty": "1 set" }
+      ],
+      "volumeDiscounts": [
+        { "minQty": 25, "maxQty": 49, "discountPercent": 5 },
+        { "minQty": 50, "maxQty": 99, "discountPercent": 9 },
+        { "minQty": 100, "maxQty": null, "discountPercent": 13 }
+      ],
+      "quota": {
+        "batchLabel": "Pre-Order Akhir Tahun",
+        "booked": 68,
+        "total": 120,
+        "closingDate": "2027-11-28",
+        "estimatedDispatchWindow": "08–18 Desember 2027"
+      },
+      "allowedBrandingIds": ["kartu-ucapan", "sleeve-pita", "emboss-box", "grafir-tumbler", "hardbox-custom-warna"]
+    },
+    {
+      "id": "pkg-vip-royal",
+      "slug": "vip-royal-bespoke",
+      "sku": "RG-VIP-01",
+      "name": "VIP Royal Bespoke Chest",
+      "tier": "vip-custom",
+      "occasion": "lebaran",
+      "pricePerBox": 1450000,
+      "badge": "Slot Terbatas",
+      "featured": true,
+      "shortDescription": "Hampers kustom penuh untuk C-level, komisaris, investor, dan klien VVIP.",
+      "description": "Peti kayu sungkai finishing walnut gelap atau hardbox velvet warna korporat khusus. Isi dapat disesuaikan penuh dengan profil penerima, dilengkapi emboss logo emas pada tutup box, grafir nama penerima di kartu & tumbler, serta kurir khusus Jabodetabek.",
+      "dimensions": "42 × 31 × 17 cm",
+      "weightGram": 4100,
+      "boxMaterial": "Peti Kayu Sungkai Finishing Walnut / Custom Velvet Chest",
+      "leadTimeDays": "10–14 hari kerja",
+      "moq": 10,
+      "image": "/images/hamper-vip.svg",
+      "gallery": [
+        "/images/hamper-vip.svg",
+        "/images/branding-emboss.svg",
+        "/images/branding-tumbler.svg",
+        "/images/branding-card.svg"
+      ],
+      "items": [
+        { "name": "Kurma Medjool Jumbo Reserve", "detail": "Kotak kayu mini ukir, 450g", "qty": "1 box" },
+        { "name": "Kue Kering Artisan Trio", "detail": "Nastar, Kastengel, Putri Salju Mete @300g", "qty": "3 jar" },
+        { "name": "Teapot & 2 Cup Ceramic Heirloom", "detail": "Desain kontemporer emerald-gold", "qty": "1 set" },
+        { "name": "Madu Sidr Yaman Premium", "detail": "Botol kaca kristal 250ml", "qty": "1 btl" },
+        { "name": "Bespoke Brass Emblem + Wax Card", "detail": "Logo perusahaan timbul di box & kartu", "qty": "1 set" },
+        { "name": "Dedicated Courier & Foto Serah Terima", "detail": "Khusus area Jabodetabek", "qty": "termasuk" }
+      ],
+      "volumeDiscounts": [
+        { "minQty": 20, "maxQty": 49, "discountPercent": 6 },
+        { "minQty": 50, "maxQty": null, "discountPercent": 10 }
+      ],
+      "quota": {
+        "batchLabel": "Slot VVIP Lebaran",
+        "booked": 38,
+        "total": 60,
+        "closingDate": "2027-03-03",
+        "estimatedDispatchWindow": "10–17 Maret 2027"
+      },
+      "allowedBrandingIds": ["kartu-ucapan", "sleeve-pita", "emboss-box", "grafir-tumbler", "hardbox-custom-warna"]
+    },
+    {
+      "id": "pkg-vip-executive-welcome",
+      "slug": "vip-executive-welcome",
+      "sku": "RG-VIP-02",
+      "name": "VIP Executive Welcome Suite",
+      "tier": "vip-custom",
+      "occasion": "onboarding-event",
+      "pricePerBox": 1280000,
+      "featured": false,
+      "shortDescription": "Set penyambutan pimpinan baru, pembicara konferensi internasional, atau penandatanganan MoU.",
+      "description": "Menghadirkan pengalaman unboxing berkelas dengan organizer kulit sintetis premium, tumbler vacuum grafir laser, notebook kulit timbul, dan kopi single-origin pilihan dalam hardbox berbusa presisi.",
+      "dimensions": "38 × 28 × 12 cm",
+      "weightGram": 2650,
+      "boxMaterial": "Custom Hardbox Suede Interior + Penutup Magnetik",
+      "leadTimeDays": "9–14 hari kerja",
+      "moq": 10,
+      "image": "/images/hamper-onboarding.svg",
+      "gallery": [
+        "/images/hamper-onboarding.svg",
+        "/images/branding-tumbler.svg",
+        "/images/branding-emboss.svg"
+      ],
+      "items": [
+        { "name": "Leather Desk Valet & Card Holder", "detail": "Material microfiber leather warna emerald/espresso", "qty": "1 set" },
+        { "name": "Tumbler Stainless Grafir Nama", "detail": "Double-wall matte 500ml", "qty": "1 pcs" },
+        { "name": "Hardcover Executive Journal", "detail": "Emboss logo perusahaan di cover depan", "qty": "1 pcs" },
+        { "name": "Artisan Coffee & Chocolate Pairing", "detail": "Edisi khusus tamu kehormatan", "qty": "1 set" }
+      ],
+      "volumeDiscounts": [
+        { "minQty": 20, "maxQty": 49, "discountPercent": 6 },
+        { "minQty": 50, "maxQty": null, "discountPercent": 10 }
+      ],
+      "quota": {
+        "batchLabel": "Ready Custom Order",
+        "booked": 24,
+        "total": 50,
+        "closingDate": "2027-04-15",
+        "estimatedDispatchWindow": "10–14 hari kerja pasca approval mockup"
+      },
+      "allowedBrandingIds": ["kartu-ucapan", "sleeve-pita", "emboss-box", "grafir-tumbler", "hardbox-custom-warna"]
+    }
+  ],
+  "brandingOptions": [
+    {
+      "id": "kartu-ucapan",
+      "name": "Kartu Ucapan Custom Logo & Pesan Direksi",
+      "shortLabel": "Kartu Ucapan",
+      "surface": "Kartu art carton 310gsm + amplop linen",
+      "pricePerBox": 12000,
+      "freeMinQty": 20,
+      "moq": 10,
+      "leadTimeExtraDays": 1,
+      "description": "Cetak logo perusahaan, tanda tangan direksi, serta pesan khusus berbahasa Indonesia atau Inggris. Gratis untuk pemesanan minimal 20 box.",
+      "acceptedFormats": "PDF vektor, AI, EPS, atau PNG transparan min. 300 DPI",
+      "previewImage": "/images/branding-card.svg"
+    },
+    {
+      "id": "sleeve-pita",
+      "name": "Belly Band / Sleeve Box & Pita Satin Logo",
+      "shortLabel": "Sleeve & Pita",
+      "surface": "Kertas textured sleeve mengelilingi box + sablon pita",
+      "pricePerBox": 22000,
+      "freeMinQty": null,
+      "moq": 25,
+      "leadTimeExtraDays": 2,
+      "description": "Sleeve kertas bertekstur membungkus box dengan warna brand perusahaan, dipadukan pita satin sablon foil emas atau perak.",
+      "acceptedFormats": "AI / EPS / PDF CMYK dengan bleed 3mm",
+      "previewImage": "/images/branding-sleeve.svg"
+    },
+    {
+      "id": "emboss-box",
+      "name": "Hot Stamp Foil Emas / Emboss Tutup Box",
+      "shortLabel": "Emboss Box",
+      "surface": "Tutup luar hardbox menggunakan plat kuningan",
+      "pricePerBox": 38000,
+      "freeMinQty": null,
+      "moq": 50,
+      "leadTimeExtraDays": 3,
+      "description": "Teknik cetak timbul dengan foil emas, rose gold, atau perak untuk tampilan permanen dan eksklusif tepat di bagian tengah tutup box.",
+      "acceptedFormats": "File vektor 1 warna (AI / EPS / SVG / PDF outline)",
+      "previewImage": "/images/branding-emboss.svg"
+    },
+    {
+      "id": "grafir-tumbler",
+      "name": "Laser Grafir Logo pada Tumbler / Mug",
+      "shortLabel": "Grafir Tumbler/Mug",
+      "surface": "Badan tumbler stainless steel atau mug keramik",
+      "pricePerBox": 35000,
+      "freeMinQty": null,
+      "moq": 30,
+      "leadTimeExtraDays": 3,
+      "description": "Grafir laser presisi tinggi yang tidak mudah pudar saat dicuci. Tersedia opsi penambahan nama individual penerima untuk kebutuhan VVIP.",
+      "acceptedFormats": "Vektor hitam-putih solid (AI / SVG / EPS)",
+      "previewImage": "/images/branding-tumbler.svg"
+    },
+    {
+      "id": "hardbox-custom-warna",
+      "name": "Custom Warna Hardbox Brand Guideline",
+      "shortLabel": "Hardbox Custom",
+      "surface": "Seluruh permukaan luar & insert box",
+      "pricePerBox": 45000,
+      "freeMinQty": null,
+      "moq": 100,
+      "leadTimeExtraDays": 5,
+      "description": "Pembuatan warna kertas linen hardbox dan tali pita mengikuti kode Pantone / brand guideline perusahaan Anda secara menyeluruh.",
+      "acceptedFormats": "Brand guideline PDF + kode Pantone/HEX",
+      "previewImage": "/images/branding-emboss.svg"
+    }
+  ],
+  "clients": [
+    { "id": "cli-1", "name": "Bank Mandiri Taspen", "initials": "BMT", "sector": "Perbankan", "boxesDelivered": 820, "addresses": 14, "year": 2026 },
+    { "id": "cli-2", "name": "PT Surya Graha Konstruksi", "initials": "SGK", "sector": "Konstruksi", "boxesDelivered": 540, "addresses": 9, "year": 2026 },
+    { "id": "cli-3", "name": "Nusantara Cloud Digital", "initials": "NCD", "sector": "Teknologi", "boxesDelivered": 460, "addresses": 112, "year": 2026 },
+    { "id": "cli-4", "name": "Astra Agro Partner Unit", "initials": "AAP", "sector": "Agribisnis", "boxesDelivered": 650, "addresses": 18, "year": 2025 },
+    { "id": "cli-5", "name": "Klinik Pratama Medika Jaya", "initials": "KMJ", "sector": "Kesehatan", "boxesDelivered": 240, "addresses": 6, "year": 2026 },
+    { "id": "cli-6", "name": "Mandala Logistik Express", "initials": "MLE", "sector": "Logistik", "boxesDelivered": 410, "addresses": 23, "year": 2025 },
+    { "id": "cli-7", "name": "Sinar Energi Terbarukan", "initials": "SET", "sector": "Energi", "boxesDelivered": 310, "addresses": 15, "year": 2026 },
+    { "id": "cli-8", "name": "Kantor Hukum Wijaya & Rekan", "initials": "W&R", "sector": "Legal", "boxesDelivered": 165, "addresses": 48, "year": 2026 },
+    { "id": "cli-9", "name": "Danantara Capital Advisory", "initials": "DCA", "sector": "Keuangan", "boxesDelivered": 190, "addresses": 64, "year": 2025 },
+    { "id": "cli-10", "name": "Cipta Kreasi Media Group", "initials": "CKM", "sector": "Agensi & Media", "boxesDelivered": 380, "addresses": 85, "year": 2026 }
+  ],
+  "caseStudies": [
+    {
+      "id": "cs-1",
+      "client": "Nusantara Cloud Digital",
+      "sector": "Teknologi & SaaS",
+      "occasion": "Lebaran 2026",
+      "tierLabel": "Gold Raya Nusantara",
+      "totalBoxes": 460,
+      "totalAddresses": 112,
+      "leadTime": "9 hari kerja",
+      "highlight": "Seluruh 112 alamat rumah karyawan hybrid dan klien enterprise terkirim lengkap dengan laporan resi massal Excel serta faktur pajak PPN 11% dalam satu PO."
+    },
+    {
+      "id": "cs-2",
+      "client": "Bank Mandiri Taspen (Cabang Regional)",
+      "sector": "Perbankan",
+      "occasion": "Lebaran 2026",
+      "tierLabel": "Gold & Platinum Mix",
+      "totalBoxes": 820,
+      "totalAddresses": 14,
+      "leadTime": "11 hari kerja",
+      "highlight": "Menggabungkan emboss foil emas pada tutup box dan kartu ucapan tanda tangan pimpinan regional. Pengiriman terjadwal ke 14 titik kantor cabang dengan BA serah terima."
+    },
+    {
+      "id": "cs-3",
+      "client": "Danantara Capital Advisory",
+      "sector": "Keuangan & Investasi",
+      "occasion": "Akhir Tahun 2025",
+      "tierLabel": "VIP Royal Bespoke",
+      "totalBoxes": 190,
+      "totalAddresses": 64,
+      "leadTime": "12 hari kerja",
+      "highlight": "Personalisasi nama masing-masing penerima VVIP pada kartu ucapan dan grafir tumbler, diantarkan oleh kurir dedicated Jakarta–Bandung–Surabaya."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "testi-1",
+      "quote": "Quotation resmi dan lampiran faktur pajak rapi sekali. Tim finance kami tidak perlu bolak-balik revisi dokumen PO karena formatnya sudah sesuai standar perusahaan.",
+      "author": "Ratna Puspita",
+      "role": "Head of Procurement",
+      "company": "PT Surya Graha Konstruksi",
+      "orderScale": "540 box • 9 cabang"
+    },
+    {
+      "id": "testi-2",
+      "quote": "Mengirim ke 112 alamat berbeda biasanya bikin panik. RayaGift Studio menyediakan template Excel sederhana dan rekap nomor resi real-time sampai semua box diterima.",
+      "author": "Dimas Prasetyo",
+      "role": "People Operations Lead",
+      "company": "Nusantara Cloud Digital",
+      "orderScale": "460 box • 112 alamat"
+    },
+    {
+      "id": "testi-3",
+      "quote": "Hasil hot stamp foil emas logo kami di hardbox emerald sangat tajam. Banyak klien direksi yang langsung memuji kerapian kemasannya tahun ini.",
+      "author": "Nadya Larasati",
+      "role": "Corporate Secretary",
+      "company": "Sinar Energi Terbarukan",
+      "orderScale": "310 box • Platinum & Gold"
+    },
+    {
+      "id": "testi-4",
+      "quote": "Respons WhatsApp cepat dan informatif. Sebelum produksi massal, kami dikirimkan foto dummy mockup fisik sehingga persetujuan internal berjalan mulus.",
+      "author": "Hendra Wijaya",
+      "role": "General Affair Manager",
+      "company": "Mandala Logistik Express",
+      "orderScale": "410 box • 23 titik kirim"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "category": "Quotation & PO",
+      "question": "Apakah tersedia surat penawaran resmi (quotation) untuk pengajuan internal?",
+      "answer": "Ya. Setelah Anda mengirim detail kebutuhan lewat WhatsApp atau kalkulator quotation, tim corporate kami menerbitkan surat penawaran resmi dalam format PDF (berkop perusahaan, rincian SKU, diskon volume, estimasi PPN, dan jadwal pengiriman) maksimal dalam 2 jam kerja."
+    },
+    {
+      "id": "faq-2",
+      "category": "Quotation & PO",
+      "question": "Bagaimana skema pembayaran, DP, dan termin untuk pembeli korporat?",
+      "answer": "Standar pemesanan korporat adalah DP 50% saat PO diterbitkan untuk mengunci kuota pre-order dan bahan kemasan, serta pelunasan 50% sebelum barang dikirim atau H-1 pengiriman. Untuk perusahaan mitra tetap atau nilai PO di atas Rp75.000.000 tersedia opsi termin NET 14 setelah verifikasi dokumen."
+    },
+    {
+      "id": "faq-3",
+      "category": "Faktur Pajak",
+      "question": "Apakah RayaGift Studio dapat menerbitkan Faktur Pajak PPN 11%?",
+      "answer": "Tentu. Harga katalog belum termasuk PPN 11%. Bila perusahaan Anda memerlukan Faktur Pajak resmi (e-Faktur), cukup centang opsi Faktur Pajak pada kalkulator quotation dan lampirkan NPWP/SPPKP serta alamat terdaftar saat konfirmasi PO."
+    },
+    {
+      "id": "faq-4",
+      "category": "Pengiriman Multi-Alamat",
+      "question": "Bagaimana mekanisme pengiriman ke banyak alamat sekaligus (multi-alamat)?",
+      "answer": "Kami menyediakan template Excel standar berisi nama penerima, nomor telepon aktif, alamat lengkap, kode pos, serta opsi pesan kartu berbeda per penerima. Setelah box lulus QC, kami urus pengemasan pelindung tambahan (bubble wrap + dus luar) dan membagikan rekap resi terpusat untuk seluruh titik kirim."
+    },
+    {
+      "id": "faq-5",
+      "category": "Pengiriman Multi-Alamat",
+      "question": "Apakah biaya kirim multi-alamat sudah termasuk dalam kalkulator estimasi?",
+      "answer": "Kalkulator hanya menampilkan estimasi biaya sortir & administrasi multi-alamat (Rp18.000 per titik alamat tambahan setelah alamat pertama). Ongkos kirim aktual ekspedisi kargo/kurir instan akan dihitung berdasarkan berat volumetrik dan kode pos tujuan lalu dicantumkan final di dalam surat penawaran resmi."
+    },
+    {
+      "id": "faq-6",
+      "category": "Branding & MOQ",
+      "question": "Berapa minimal order (MOQ) untuk branding logo custom di box dan kartu?",
+      "answer": "Kartu ucapan custom logo minimal 10 box (gratis untuk minimal 20 box). Sleeve box & pita logo minimal 25 box, laser grafir tumbler/mug minimal 30 box, hot stamp foil emas/emboss tutup box minimal 50 box, dan custom warna hardbox sesuai Pantone brand minimal 100 box."
+    },
+    {
+      "id": "faq-7",
+      "category": "Branding & MOQ",
+      "question": "Format file logo apa yang harus disiapkan oleh tim desain/marketing kami?",
+      "answer": "Untuk hasil cetak tajam dan emboss presisi, mohon siapkan file vektor (AI, EPS, SVG, atau PDF dengan font sudah di-outline). Untuk kartu ucapan digital, PNG transparan minimal 300 DPI juga dapat kami terima."
+    },
+    {
+      "id": "faq-8",
+      "category": "Kuota & Jadwal PO",
+      "question": "Apakah bisa memesan sampel box terlebih dahulu sebelum PO massal?",
+      "answer": "Ya, sampel fisik tanpa logo custom tersedia dengan harga satuan normal ditambah ongkos kirim. Bila berlanjut menjadi PO minimal 30 box pada periode yang sama, biaya 1 box sampel akan dipotongkan langsung sebagai potongan nilai tagihan."
+    },
+    {
+      "id": "faq-9",
+      "category": "Kuota & Jadwal PO",
+      "question": "Kapan batas akhir pemesanan pre-order Lebaran dan apakah kuota bisa habis lebih cepat?",
+      "answer": "Batas akhir PO Batch 2 Lebaran 2027 adalah 10 Maret 2027. Namun slot produksi setiap tier ditutup lebih awal apabila kuota box sudah penuh. Kami menyarankan perusahaan melakukan penguncian slot minimal 3 minggu sebelum tanggal target pengiriman."
+    },
+    {
+      "id": "faq-10",
+      "category": "Kuota & Jadwal PO",
+      "question": "Apakah seluruh isi makanan dan minuman tersertifikasi Halal dan aman disimpan?",
+      "answer": "Seluruh produk cookies, kurma, madu, teh, dan cokelat yang kami kurasi berasal dari produsen tersertifikasi Halal MUI/BPJPH dengan masa simpan minimal 3–6 bulan sejak tanggal pengiriman. Tanggal kedaluwarsa tertera rapi pada setiap kemasan dalam."
+    }
+  ]
+}

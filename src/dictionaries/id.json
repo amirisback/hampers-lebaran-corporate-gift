@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "RayaGift Studio",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -19,6 +19,10 @@
   },
   "nav": {
     "home": "Beranda",
+    "packages": "Katalog Paket",
+    "branding": "Branding Korporat",
+    "quotation": "Request Quotation",
+    "faq": "FAQ & Klien",
     "about": "Tentang",
     "contact": "Kontak",
     "menu": "Menu",
@@ -31,28 +35,28 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
-    "templates": "Template",
-    "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "title": "Hampers Lebaran & Corporate Gift untuk Klien dan Tim Anda",
+    "subtitle": "Katalog paket bertingkat Silver hingga VIP Custom dengan branding logo perusahaan, surat penawaran resmi, faktur pajak PPN, dan pengiriman multi-alamat.",
+    "description": "Pilih paket yang paling sesuai dengan anggaran HR, GA, atau procurement, lalu ajukan quotation resmi melalui WhatsApp.",
+    "templates": "Katalog Paket",
+    "learning": "Branding Korporat",
+    "deployNow": "Minta Quotation",
+    "documentation": "Lihat Semua Paket"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "RayaGift Studio — Hampers Lebaran & Corporate Gift",
+    "description": "Katalog hampers Lebaran dan corporate gift bertingkat (Silver, Gold, Platinum, VIP Custom) dengan opsi branding logo, faktur pajak PPN, quotation resmi, dan pengiriman multi-alamat."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, halaman atau paket hampers yang Anda cari tidak tersedia.",
     "serverError": "Kesalahan Server",
     "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} RayaGift Studio. Semua hak dilindungi.",
+    "madeWith": "Disusun untuk kebutuhan corporate gifting Indonesia"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",

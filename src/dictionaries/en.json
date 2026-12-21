@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "RayaGift Studio",
     "loading": "Loading...",
     "error": "An error occurred",
     "retry": "Retry",
@@ -19,6 +19,10 @@
   },
   "nav": {
     "home": "Home",
+    "packages": "Package Catalog",
+    "branding": "Corporate Branding",
+    "quotation": "Request Quotation",
+    "faq": "FAQ & Clients",
     "about": "About",
     "contact": "Contact",
     "menu": "Menu",
@@ -31,28 +35,28 @@
     "system": "System"
   },
   "home": {
-    "title": "Welcome",
-    "subtitle": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to",
-    "templates": "Templates",
-    "learning": "Learning Center",
-    "deployNow": "Deploy Now",
-    "documentation": "Documentation"
+    "title": "Eid Hampers & Corporate Gifts for Clients and Teams",
+    "subtitle": "Tiered Silver to VIP Custom gift boxes with corporate logo branding, official quotation letters, VAT tax invoices, and multi-address delivery.",
+    "description": "Select the tier that fits your HR, GA, or procurement budget, then request an official quotation via WhatsApp.",
+    "templates": "Package Catalog",
+    "learning": "Corporate Branding",
+    "deployNow": "Request Quotation",
+    "documentation": "Browse Packages"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Progressive Web Application"
+    "title": "RayaGift Studio — Eid Hampers & Corporate Gift",
+    "description": "Tiered Eid hampers and corporate gift catalog (Silver, Gold, Platinum, VIP Custom) featuring logo branding, VAT tax invoices, official quotations, and multi-address shipping."
   },
   "error": {
     "notFound": "Page not found",
-    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "notFoundDescription": "Sorry, the page or hamper package you are looking for is not available.",
     "serverError": "Server Error",
     "serverErrorDescription": "A server error occurred. Please try again later.",
     "goHome": "Go to Homepage"
   },
   "footer": {
-    "copyright": "© {year} Amir App. All rights reserved.",
-    "madeWith": "Made with"
+    "copyright": "© {year} RayaGift Studio. All rights reserved.",
+    "madeWith": "Curated for corporate gifting in Indonesia"
   },
   "demo": {
     "title": "ID Encryption & Obfuscation",

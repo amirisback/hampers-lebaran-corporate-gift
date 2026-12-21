@@ -3,48 +3,60 @@
 @variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #09090b;
+  --background: #faf8f3;
+  --foreground: #14231d;
   --card: #ffffff;
-  --card-foreground: #09090b;
+  --card-foreground: #14231d;
   --popover: #ffffff;
-  --popover-foreground: #09090b;
-  --primary: #18181b;
-  --primary-foreground: #fafafa;
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
-  --accent: #f4f4f5;
-  --accent-foreground: #18181b;
-  --destructive: #ef4444;
-  --destructive-foreground: #fafafa;
-  --border: #e4e4e7;
-  --input: #e4e4e7;
-  --ring: #18181b;
-  --radius: 0.5rem;
+  --popover-foreground: #14231d;
+  --primary: #065f46;
+  --primary-hover: #044c38;
+  --primary-foreground: #faf8f3;
+  --secondary: #f2eee5;
+  --secondary-foreground: #183228;
+  --muted: #efeae0;
+  --muted-foreground: #4b5e56;
+  --accent: #b45309;
+  --accent-soft: #fef3c7;
+  --accent-foreground: #fffdf8;
+  --whatsapp: #15803d;
+  --whatsapp-hover: #166534;
+  --whatsapp-foreground: #ffffff;
+  --destructive: #b91c1c;
+  --destructive-foreground: #faf8f3;
+  --border: #e2dacb;
+  --input: #d6cbb7;
+  --ring: #065f46;
+  --surface-elevated: #fffdf9;
+  --radius: 0.75rem;
 }
 
 .dark {
-  --background: #09090b;
-  --foreground: #fafafa;
-  --card: #09090b;
-  --card-foreground: #fafafa;
-  --popover: #09090b;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #18181b;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
-  --muted-foreground: #a1a1aa;
-  --accent: #27272a;
-  --accent-foreground: #fafafa;
-  --destructive: #7f1d1d;
-  --destructive-foreground: #fafafa;
-  --border: #27272a;
-  --input: #27272a;
-  --ring: #d4d4d8;
+  --background: #0b1411;
+  --foreground: #f3f1ea;
+  --card: #111e19;
+  --card-foreground: #f3f1ea;
+  --popover: #111e19;
+  --popover-foreground: #f3f1ea;
+  --primary: #10b981;
+  --primary-hover: #059669;
+  --primary-foreground: #052e1e;
+  --secondary: #182a23;
+  --secondary-foreground: #e6efe9;
+  --muted: #162620;
+  --muted-foreground: #9cb3a8;
+  --accent: #d97706;
+  --accent-soft: #31210a;
+  --accent-foreground: #fffbeb;
+  --whatsapp: #15803d;
+  --whatsapp-hover: #166534;
+  --whatsapp-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #f3f1ea;
+  --border: #22382f;
+  --input: #2b463b;
+  --ring: #34d399;
+  --surface-elevated: #14241e;
 }
 
 @theme inline {
@@ -55,28 +67,116 @@
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
   --color-primary-foreground: var(--primary-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
   --color-accent-foreground: var(--accent-foreground);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-hover: var(--whatsapp-hover);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-surface-elevated: var(--surface-elevated);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-playfair-display);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--font-playfair-display), Georgia, Cambria, serif;
+}
+
+.geometric-motif {
+  background-image: radial-gradient(
+      color-mix(in srgb, var(--accent) 16%, transparent) 1px,
+      transparent 1px
+    ),
+    radial-gradient(
+      color-mix(in srgb, var(--primary) 12%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Native accessible accordion progressive enhancement */
+.faq-accordion details > summary {
+  list-style: none;
+}
+
+.faq-accordion details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-accordion details > summary .faq-chevron {
+  transition: rotate 0.2s ease;
+}
+
+.faq-accordion details[open] > summary .faq-chevron {
+  rotate: 180deg;
+}
+
+.faq-accordion details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.faq-accordion details:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-accordion details::details-content {
+    transition: block-size, content-visibility, display;
+    transition-duration: 0.26s;
+    transition-timing-function: ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .faq-accordion details > summary .faq-chevron {
+    transition: none;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #14231d !important;
+  }
 }
